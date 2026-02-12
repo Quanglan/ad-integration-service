@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs # Đường dẫn này phải khớp với cái Swagger đang gọi
+    enabled: true
+  swagger-ui:
+    enabled: true
+    # Đường dẫn để bạn truy cập giao diện (mặc định là /swagger-ui.html)
+    path: /swagger-ui.html
+    # Sắp xếp các API theo thứ tự bảng chữ cái hoặc phương thức
+    operations-sorter: alpha
+
+# Các cấu hình custom dưới đây bạn có thể dùng để hiển thị thông tin lên giao diện
+openapi:
+  service:
+    title: API Admin Portal Integration Service
+    version: 1.0.0
+    description: "Middleware service for validating EGP requests and forwarding to Admin Portal"

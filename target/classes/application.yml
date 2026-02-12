@@ -1,0 +1,20 @@
+admin-portal:
+  api:
+    # Base URL của hệ thống Ngân hàng
+    base-url: https://lending-sit-fo.vietcombank.com.vn
+    # Endpoint cụ thể cho nghiệp vụ xác thực
+    auth-path: /micro/authentication/api/v1.0/authorization
+    workflow-path: /micro/internal/api/v1.0/matrix/workflow
+  timeout:
+    connect: 5000 # 5 seconds
+    read: 10000   # 10 seconds
+
+spring:
+  application:
+    name: ad-integration-app
+  profiles:
+    active: dev #@spring.properties.active@
+
+logging:
+  level:
+    com.adminportal.integration: DEBUG

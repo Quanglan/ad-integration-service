@@ -1,0 +1,52 @@
+{
+  "groups": [
+    {
+      "name": "admin-portal",
+      "type": "com.adminportal.integration.config.properties.AdminPortalProperties",
+      "sourceType": "com.adminportal.integration.config.properties.AdminPortalProperties"
+    },
+    {
+      "name": "admin-portal.api",
+      "type": "com.adminportal.integration.config.properties.AdminPortalProperties$Api",
+      "sourceType": "com.adminportal.integration.config.properties.AdminPortalProperties",
+      "sourceMethod": "getApi()"
+    },
+    {
+      "name": "admin-portal.timeout",
+      "type": "com.adminportal.integration.config.properties.AdminPortalProperties$Timeout",
+      "sourceType": "com.adminportal.integration.config.properties.AdminPortalProperties",
+      "sourceMethod": "getTimeout()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "admin-portal.api.auth-path",
+      "type": "java.lang.String",
+      "sourceType": "com.adminportal.integration.config.properties.AdminPortalProperties$Api"
+    },
+    {
+      "name": "admin-portal.api.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.adminportal.integration.config.properties.AdminPortalProperties$Api"
+    },
+    {
+      "name": "admin-portal.api.workflow-path",
+      "type": "java.lang.String",
+      "sourceType": "com.adminportal.integration.config.properties.AdminPortalProperties$Api"
+    },
+    {
+      "name": "admin-portal.timeout.connect",
+      "type": "java.lang.Integer",
+      "sourceType": "com.adminportal.integration.config.properties.AdminPortalProperties$Timeout"
+    },
+    {
+      "name": "admin-portal.timeout.read",
+      "type": "java.lang.Integer",
+      "sourceType": "com.adminportal.integration.config.properties.AdminPortalProperties$Timeout"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}
